@@ -1,0 +1,104 @@
+html {
+    box-sizing: border-box;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Open sans', sans-serif;
+    background: #ffffff;
+    background: linear-gradient(90deg, #ffffff 50%, #d9e3ef 50%);
+    max-width: 1920px;
+    min-height: 1029px;
+}
+.container {
+    max-width: 1170px;
+    min-height: 1029px;
+    margin: 0 auto;
+    background-image: url(../IMG/43357006_6108125272189_6996131095276158976_n\ копия.png);
+    background-repeat: no-repeat;
+    background-position: 180%, 70%;
+}
+
+/* Header */
+
+.header {
+}
+.header__menu {
+    display: flex;
+    justify-content: space-between;
+}
+.header__menu-left {
+    margin-top: 34px;
+}
+.header__menu-ul {
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+.header__menu-ul:hover {
+    gap: 70px;
+}
+
+.header__menu-a {
+    text-decoration: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 7%;
+    color: #000000;
+    font-weight: 400;
+}
+.header__menu-a:hover {
+    display: block;
+    border: thin solid black;
+    width: 106px;
+    height: 41px;
+    text-align: center;
+    padding-top: 8px;
+    letter-spacing: 10%;
+}
+.header__menu-right {
+    margin-top: 45px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Main */
+
+.main {
+    margin-top: 261px;
+    margin-left: 30px;
+}
+h1 {
+    font-size: 60px;
+    font-weight: 700;
+    color: #373737;
+}
+button {
+    width: 212px;
+    height: 66px;
+    background-color: #373737;
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 12%;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.btn_link {
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 12%;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+button:hover {
+    background-color:#ffffff;
+    border: #373737 thin solid;
+    color: #373737;
+}
+.btn_link:hover {
+    color: #373737;
+}
